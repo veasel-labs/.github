@@ -37,10 +37,10 @@ The organization avatar uses original Veasel Labs pixel-art character artwork; i
   documentation (including [MCP servers](https://www.veasel.dev/docs/mcp/)),
   downloads, and project roadmap.
 - [Homebrew tap](https://github.com/veasel-labs/homebrew-tap) — official macOS
-  cask for verified preview releases.
+  casks (`veasel-code` and `veasel-desktop`) for verified preview releases.
 - [AUR package](https://github.com/veasel-labs/aur-package) — Arch Linux
-  `veasel-code-bin` packaging for the same verified Linux previews.
-
+  `veasel-code-bin` and `veasel-desktop-bin` packaging for the same verified
+  Linux previews.
 - [Official plugin marketplace](https://github.com/veasel-labs/agent-toolkit)
   — reviewed registry and generated client manifests.
 
