@@ -20,18 +20,25 @@ native performance, understandable behavior, and practical AI workflows.
 
 ## Projects
 
-- **[Veasel Code](https://github.com/veasel-labs/veasel)** — an open-source,
-  V-native coding assistant in active development. Follow its implementation
-  status and compatibility notes before relying on features still in progress.
+- **[Veasel Code](https://github.com/veasel-labs/veasel)** — an open-source
+  coding assistant with a single V-native runtime serving both TUI and Desktop
+  clients, plus an optional World. Follow its implementation status and
+  compatibility notes before relying on features still in progress.
 - **[veasel.dev](https://www.veasel.dev/)** — the project home, field guide
   (including [MCP servers](https://www.veasel.dev/docs/mcp/),
-  [TUI](https://www.veasel.dev/docs/tui/), and honest
+  [TUI](https://www.veasel.dev/docs/tui/),
+  [Desktop](https://www.veasel.dev/docs/desktop/), and honest
   [evals status](https://www.veasel.dev/evals/)), API reference, and current
   roadmap.
 - **[homebrew-tap](https://github.com/veasel-labs/homebrew-tap)** — official
-  Homebrew cask for verified macOS previews (`brew tap veasel-labs/tap`).
+  Homebrew tap (`brew tap veasel-labs/tap`) with the `veasel-code` and
+  `veasel-desktop` macOS casks for verified previews.
 - **[aur-package](https://github.com/veasel-labs/aur-package)** — AUR
-  `veasel-code-bin` packaging that tracks the same verified Linux prereleases.
+  packaging for `veasel-code-bin` and `veasel-desktop-bin`, tracking the same
+  verified Linux prereleases.
+- **[veasel-labs/agent-toolkit](https://github.com/veasel-labs/agent-toolkit)** —
+  official plugin marketplace and reviewed registry consumed by Veasel's TUI
+  and Desktop Library.
 
 ## How we work
 
