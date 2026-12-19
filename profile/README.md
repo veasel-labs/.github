@@ -6,7 +6,7 @@
 
 Single compiled V runtime, Vulpi native desktop shell, SolidJS + OpenTUI, and self-hosted runner architecture with fail-closed OS sandboxing and multi-harness freedom.
 
-[veasel.dev](https://www.veasel.dev/) · [Veasel Code](https://github.com/veasel-labs/veasel) · [Releases](https://github.com/veasel-labs/veasel/releases) · [Plugin & Preset Catalog](https://github.com/veasel-labs/agent-toolkit) · [Self-Hosted](https://github.com/veasel-labs/veasel-self-hosted) · [Discord](https://discord.gg/bR5VyATgka) · [Discussions](https://github.com/veasel-labs/veasel/discussions) · [Sponsor](https://github.com/sponsors/ulises-jeremias)
+[veasel.dev](https://www.veasel.dev/) · [Veasel Code](https://github.com/veasel-labs/veasel) · [Releases](https://github.com/veasel-labs/veasel/releases) · [Plugin & Preset Catalog](https://github.com/veasel-labs/agent-toolkit) · [Self-Hosted](https://github.com/veasel-labs/veasel-self-hosted) · [Enterprise Adoption](https://github.com/veasel-labs/veasel/issues/new?template=enterprise-adoption.yml) · [Discord](https://discord.gg/bR5VyATgka) · [Discussions](https://github.com/veasel-labs/veasel/discussions) · [Sponsor](https://github.com/sponsors/ulises-jeremias)
 
 [![Veasel Code CI](https://github.com/veasel-labs/veasel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/veasel-labs/veasel/actions/workflows/ci.yml)
 [![Self-Hosted CI](https://github.com/veasel-labs/veasel-self-hosted/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/veasel-labs/veasel-self-hosted/actions/workflows/ci.yml)
@@ -71,4 +71,10 @@ We separate shipped capabilities clearly from active roadmap work:
 - Publish reproducible benchmarks with exact hardware, workload definitions, and methodology.
 - Welcome constructive, respectful contributions across code, docs, packaging, and security.
 
-Start with the [contribution guide](https://github.com/veasel-labs/veasel/blob/main/CONTRIBUTING.md), review our [security policy](https://github.com/veasel-labs/veasel/blob/main/SECURITY.md), join the [Discord community](https://discord.gg/bR5VyATgka) or [GitHub Discussions](https://github.com/veasel-labs/veasel/discussions), or support ongoing open-source work via [GitHub Sponsors](https://github.com/sponsors/ulises-jeremias).
+Start with the [contribution guide](https://github.com/veasel-labs/veasel/blob/main/CONTRIBUTING.md) and review our [security policy](https://github.com/veasel-labs/veasel/blob/main/SECURITY.md).
+
+## Enterprise Adoption & Community Support
+
+- **Self-Hosted & Organization Evaluations**: Use the [Enterprise Adoption & Deployment Support](https://github.com/veasel-labs/veasel/issues/new?template=enterprise-adoption.yml) form to share non-sensitive deployment requirements and questions (never post credentials, tokens, or confidential host/network details).
+- **Community & Q&A**: Join [GitHub Discussions](https://github.com/veasel-labs/veasel/discussions) for architecture and usage discussions, or [Discord](https://discord.gg/bR5VyATgka) for community chat.
+- **Sponsorship**: Support ongoing open-source work via [GitHub Sponsors](https://github.com/sponsors/ulises-jeremias).

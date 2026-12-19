@@ -20,6 +20,7 @@ The organization avatar uses original Veasel Labs pixel-art character artwork; i
 - [Security policy](SECURITY.md)
 - [Support channels](SUPPORT.md)
 - [Bug report form](ISSUE_TEMPLATE/bug.yml)
+- [Enterprise adoption form](ISSUE_TEMPLATE/enterprise-adoption.yml)
 - [Feature request form](ISSUE_TEMPLATE/feature.yml)
 - [Pull request template](PULL_REQUEST_TEMPLATE.md)
 - [Issue form settings](ISSUE_TEMPLATE/config.yml)

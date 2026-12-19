@@ -15,6 +15,7 @@ const requiredFiles = [
   ".github/dependabot.yml",
   "ISSUE_TEMPLATE/config.yml",
   "ISSUE_TEMPLATE/bug.yml",
+  "ISSUE_TEMPLATE/enterprise-adoption.yml",
   "ISSUE_TEMPLATE/feature.yml",
   ".github/workflows/validate-community.yml",
   ".node-version",
